@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100vh;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    height: fit-content;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+#taskSection {
+    background: #fff;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+h1,
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#heading {
+    margin: 15px 0 20px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.authTab {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabButton {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    background: #e5e5e5;
+}
+
+.active-tab {
+    background: #007bff;
+    color: white;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#register,
+#login {
+    width: 100%;
+}
+
+#logout {
+    background: #dc3545;
+}
+
+.topBar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.statCard {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    background: #f0f0f0;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#searchInput {
+    margin-bottom: 15px;
+}
+
+.input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#textInput {
+    flex: 1;
+    height: 42px;
+    margin: 0;
+}
+
+#addTask {
+    height: 42px;
+    white-space: nowrap;
+}
+
+.taskSection {
+    margin-top: 20px;
+}
+
+.taskSection h2 {
+    text-align: left;
+}
+
+#openTaskList,
+#completedTaskList {
+    list-style: none;
+}
+
+#openTaskList li,
+#completedTaskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    width: 100%;
+    min-width: 0;
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.task-content span {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.edit-btn {
+    background: #ffc107;
+    color: black;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.emptyMessage {
+    display: none;
+    text-align: center;
+    color: gray;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .input,
+    .stats,
+    .topBar {
+        flex-direction: column;
+    }
+
+    #addTask {
+        width: 100%;
+    }
+}

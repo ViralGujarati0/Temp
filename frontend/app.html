@@ -1,0 +1,99 @@
+<html> 
+    <head> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Task Tracker</title> 
+        <link rel="stylesheet" href="app.css"> 
+        <script src="script.js" defer></script> 
+    </head> 
+    <body>
+        <div class="container">
+            <div id="auth">
+                <div class="authTab">
+                    <button id="registerTab" class="tabButton active-tab">
+                        Register
+                    </button>
+                    <button id="loginTab" class="tabButton">
+                        Login
+                    </button>
+                </div>
+                <div id="registerForm">
+                    <h2>Register</h2>    
+                    <label for="username">Username</label>
+                    <input type="text" id="username" maxlength="20" placeholder="Username">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password">
+                    <button id="register">
+                        Register
+                    </button>
+                </div>
+                <div id="loginForm" style="display:none;">
+                    <h2>Login</h2>
+                    <label for="loginUsername">
+                        Username
+                    </label>
+                    <input type="text" id="loginUsername" maxlength="20" placeholder="Username">
+                    <label for="loginPassword">
+                        Password
+                    </label>
+                    <input type="password" id="loginPassword" placeholder="Password">
+                    <button id="login">
+                        Login
+                    </button>
+                </div>
+            </div>
+            <div
+                id="taskSection"
+                style="display:none;"
+            >
+                <div class="topBar">
+                    <button id="logout">
+                        Logout
+                    </button>
+                </div>
+                <h1 id="heading">
+                    Welcome to Task Tracker
+                </h1>
+                <div class="stats">
+                    <div class="statCard">
+                        <span id="openCount">
+                            Open: 0
+                        </span>
+                    </div>
+                    <div class="statCard">
+                        <span id="completedCount">
+                            Completed: 0
+                        </span>
+                    </div>
+                </div>
+                <input type="text" id="searchInput" placeholder="Search tasks...">
+                <div class="input">
+                    <input type="text" id="textInput" placeholder="Enter Task" maxlength="100">
+                    <button id="addTask">
+                        Add
+                    </button>
+                </div>
+                <div class="taskSection">
+                    <h2>
+                        Open Tasks
+                    </h2>
+                    <div id="noOpenTasks" class="emptyMessage">
+                        No open tasks.
+                    </div>
+                    <ul id="openTaskList"></ul>
+                </div>
+                <div class="taskSection">
+                    <h2>
+                        Completed Tasks
+                    </h2>
+                    <div id="noCompletedTasks" class="emptyMessage">
+                        No completed tasks.
+                    </div>
+                    <ul id="completedTaskList"></ul>
+                </div>
+                <div id="noSearchResults" class="emptyMessage" style="display:none;">
+                    No matching tasks found.
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
